@@ -1,0 +1,82 @@
+# ---- Secrets & API keys ----
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+secrets.*
+credentials*.json
+*service-account*.json
+*_api_key*
+*apikey*
+.netrc
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+.conda/
+**/.venv/
+**/venv/
+
+# ---- Python caches & build ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# ---- Large data files (NYC sales xlsx, PLUTO zip, etc.) ----
+data/
+**/data/raw/
+**/data/interim/
+**/data/processed/
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.db
+*.sqlite
+# small test fixtures are allowed
+!**/tests/fixtures/**
+
+# ---- Model artifacts ----
+models/
+**/models/
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.cbm
+*.ckpt
+*.safetensors
+mlruns/
+optuna*.db
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ---- Local agent settings (may hold tokens) ----
+.claude/settings.local.json

@@ -1,0 +1,5 @@
+# Assignment 3 only — install into assignment-3/.venv
+pandas>=2.2
+openpyxl>=3.1
+# Tests use the standard-library unittest; pytest is optional:
+# pytest>=8

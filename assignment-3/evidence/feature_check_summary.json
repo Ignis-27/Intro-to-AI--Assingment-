@@ -1,0 +1,103 @@
+{
+  "rows": 7894,
+  "dev_rows": 3750,
+  "holdout_rows": 4144,
+  "missing": {
+    "age_at_sale": 35,
+    "sale_month": 0,
+    "log_lotarea": 0,
+    "assess_per_sqft": 33,
+    "latitude": 0,
+    "longitude": 0
+  },
+  "describe": {
+    "age_at_sale": {
+      "count": 7859.0,
+      "mean": 84.54,
+      "std": 23.25,
+      "min": 2.0,
+      "25%": 75.0,
+      "50%": 90.0,
+      "75%": 100.0,
+      "max": 155.0
+    },
+    "sale_month": {
+      "count": 7894.0,
+      "mean": 6.69,
+      "std": 3.46,
+      "min": 1.0,
+      "25%": 4.0,
+      "50%": 7.0,
+      "75%": 10.0,
+      "max": 12.0
+    },
+    "log_lotarea": {
+      "count": 7894.0,
+      "mean": 8.04,
+      "std": 0.75,
+      "min": 5.72,
+      "25%": 7.64,
+      "50%": 7.96,
+      "75%": 8.29,
+      "max": 16.32
+    },
+    "assess_per_sqft": {
+      "count": 7861.0,
+      "mean": 32.84,
+      "std": 8.97,
+      "min": 0.0,
+      "25%": 26.89,
+      "50%": 31.92,
+      "75%": 37.69,
+      "max": 156.82
+    },
+    "latitude": {
+      "count": 7894.0,
+      "mean": 40.71,
+      "std": 0.05,
+      "min": 40.56,
+      "25%": 40.69,
+      "50%": 40.71,
+      "75%": 40.75,
+      "max": 40.8
+    },
+    "longitude": {
+      "count": 7894.0,
+      "mean": -73.81,
+      "std": 0.06,
+      "min": -73.95,
+      "25%": -73.85,
+      "50%": -73.81,
+      "75%": -73.77,
+      "max": -73.7
+    }
+  },
+  "corr_with_label": {
+    "age_at_sale": -0.14,
+    "sale_month": -0.01,
+    "log_lotarea": 0.14,
+    "assess_per_sqft": -0.15,
+    "latitude": 0.0,
+    "longitude": 0.0
+  },
+  "vif_dev": {
+    "age_at_sale": 1.04,
+    "log_lotarea": 1.07,
+    "assess_per_sqft": 1.29,
+    "latitude": 1.37,
+    "longitude": 1.04
+  },
+  "high_corr_pairs_gt_0.8": [],
+  "psi_dev_vs_holdout": {
+    "age_at_sale": 0.0058,
+    "log_lotarea": 0.0042,
+    "assess_per_sqft": 0.0042,
+    "latitude": 0.0023,
+    "longitude": 0.0038
+  },
+  "share_of_1s": {
+    "dev": 0.5413,
+    "holdout": 0.5309
+  },
+  "note": "sale_month PSI omitted: months are the split axis, so dev/holdout differ by construction."
+}
