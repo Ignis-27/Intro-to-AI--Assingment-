@@ -1,0 +1,36 @@
+name: c4_lr_no_clip
+description: C1 with clipping turned off.
+changes_from: c1_lr
+one_change: preprocessing -> no clipping
+expected: About the same or slightly worse; the log already shrinks the extreme lot.
+model:
+  type: logistic_regression
+  class_weight: null
+features:
+- age_at_sale
+- sale_month
+- log_lotarea
+- assess_per_sqft
+- latitude
+- longitude
+preprocessing:
+  impute: median
+  missing_flags: true
+  one_hot_month: true
+  clip_quantiles: null
+  scale: true
+tuning:
+  method: optuna
+  sampler: tpe
+  n_trials: 50
+  seed: 42
+  metric: roc_auc
+cv:
+  scheme: expanding_monthly
+  train_months: Jan-Jun 2025
+  val_months:
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6

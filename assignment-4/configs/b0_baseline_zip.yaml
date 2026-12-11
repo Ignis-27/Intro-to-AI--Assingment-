@@ -1,0 +1,11 @@
+name: b0_baseline_zip
+description: Benchmark. Each ZIP's rate of 1s in the training months; overall rate for an unseen ZIP.
+changes_from: null
+one_change: null
+expected: >-
+  Weak but above 0.5 ROC-AUC, since ZIPs already differ in their rate of 1s.
+model: {type: zip_baseline, class_weight: null}
+features: [age_at_sale, sale_month, log_lotarea, assess_per_sqft, latitude, longitude]
+preprocessing: {}
+tuning: {method: none, seed: 42, metric: roc_auc}
+cv: {scheme: expanding_monthly, train_months: Jan-Jun 2025, val_months: [2, 3, 4, 5, 6]}

@@ -1,0 +1,39 @@
+name: c1_lr
+description: Tuned logistic regression with A3 preprocessing (median impute + missing
+  flags, one-hot month, clip 1st/99th, scale).
+changes_from: b0_baseline_zip
+one_change: model family -> logistic regression
+expected: Beats B0 slightly; mostly linear signals (age, value per sq ft).
+model:
+  type: logistic_regression
+  class_weight: null
+features:
+- age_at_sale
+- sale_month
+- log_lotarea
+- assess_per_sqft
+- latitude
+- longitude
+preprocessing:
+  impute: median
+  missing_flags: true
+  one_hot_month: true
+  clip_quantiles:
+  - 0.01
+  - 0.99
+  scale: true
+tuning:
+  method: optuna
+  sampler: tpe
+  n_trials: 50
+  seed: 42
+  metric: roc_auc
+cv:
+  scheme: expanding_monthly
+  train_months: Jan-Jun 2025
+  val_months:
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6

@@ -9,7 +9,7 @@ Full checklist and rubric mapping: [`README.md`](README.md). Terms: [`../GLOSSAR
 - Data, downloaded to `data/raw/` (git-ignored) by `python -m checks.download_data`.
 
 ## Current status (update this when a step finishes)
-Steps 1–7 are **done**. Only step 8, the recording, is left, plus pushing the repo to a public GitHub link. Each step below is marked ✅ done or ⏳ to do, so a fresh session can see progress without searching for `TODO`s.
+All steps are **done** and A3 is submitted. Each step below is marked ✅ done or ⏳ to do, so a fresh session can see progress without searching for `TODO`s.
 
 ## Steps (in order)
 1. ✅ **Data:** download the three public files. Only do this once the user approves.
@@ -27,7 +27,7 @@ Steps 1–7 are **done**. Only step 8, the recording, is left, plus pushing the 
    - one rejected piece
    - how the draft was steered
 7. ✅ **Walk test:** start a fresh agent session and ask "what do I do for A3?". Log the result in `walk-test.md`, then fix one thing.
-8. ⏳ **Recording:** 10 minutes or less, showing screen, voice, and face.
+8. ✅ **Recording:** 10 minutes or less, showing screen, voice, and face.
 
 ## Rules
 - The **user makes the decisions**. The agent researches, drafts options, and checks work. Don't fill in Parts 2–4 choices without asking.

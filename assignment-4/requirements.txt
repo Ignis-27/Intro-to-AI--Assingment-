@@ -1,0 +1,10 @@
+# Assignment 4 only — install into assignment-4/.venv
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1
+scikit-learn>=1.8,<1.10  # LogisticRegression uses l1_ratio (penalty is deprecated in 1.8)
+optuna>=4.0
+shap>=0.46
+pyyaml>=6.0
+joblib>=1.4
+pytest>=8

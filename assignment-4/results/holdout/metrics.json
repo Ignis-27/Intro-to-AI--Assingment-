@@ -1,0 +1,97 @@
+{ 
+  "config": "c3_rf_no_month",
+  "scored_utc": "2026-12-08 23:31:54",
+  "threshold": 0.485019,
+  "all_rows": {
+    "n": 4144,
+    "share_of_1s": 0.530888,
+    "mean_predicted": 0.54272,
+    "roc_auc": 0.740864,
+    "brier": 0.205529,
+    "accuracy_at_threshold": 0.66916,
+    "precision_at_threshold": 0.65973,
+    "recall_at_threshold": 0.778182
+  },
+  "without_repeat_lots": {
+    "n": 3963,
+    "share_of_1s": 0.523593,
+    "mean_predicted": 0.545674,
+    "roc_auc": 0.752818,
+    "brier": 0.202517,
+    "accuracy_at_threshold": 0.677265,
+    "precision_at_threshold": 0.658439,
+    "recall_at_threshold": 0.797108,
+    "repeat_lots": 159,
+    "rows_removed": 181
+  },
+  "zip_baseline": {
+    "roc_auc": 0.485154,
+    "brier": 0.253246
+  },
+  "by_month": {
+    "7": {
+      "n": 705,
+      "share_of_1s": 0.550355,
+      "mean_predicted": 0.538651,
+      "roc_auc": 0.763919,
+      "brier": 0.198385,
+      "accuracy_at_threshold": 0.699291,
+      "precision_at_threshold": 0.705607,
+      "recall_at_threshold": 0.778351
+    },
+    "8": {
+      "n": 626,
+      "share_of_1s": 0.539936,
+      "mean_predicted": 0.535681,
+      "roc_auc": 0.748839,
+      "brier": 0.201489,
+      "accuracy_at_threshold": 0.683706,
+      "precision_at_threshold": 0.684211,
+      "recall_at_threshold": 0.769231
+    },
+    "9": {
+      "n": 683,
+      "share_of_1s": 0.532943,
+      "mean_predicted": 0.55128,
+      "roc_auc": 0.728379,
+      "brier": 0.209,
+      "accuracy_at_threshold": 0.661786,
+      "precision_at_threshold": 0.64877,
+      "recall_at_threshold": 0.796703
+    },
+    "10": {
+      "n": 746,
+      "share_of_1s": 0.522788,
+      "mean_predicted": 0.546575,
+      "roc_auc": 0.759767,
+      "brier": 0.200626,
+      "accuracy_at_threshold": 0.676944,
+      "precision_at_threshold": 0.659529,
+      "recall_at_threshold": 0.789744
+    },
+    "11": {
+      "n": 615,
+      "share_of_1s": 0.502439,
+      "mean_predicted": 0.535535,
+      "roc_auc": 0.700467,
+      "brier": 0.219072,
+      "accuracy_at_threshold": 0.621138,
+      "precision_at_threshold": 0.6,
+      "recall_at_threshold": 0.737864
+    },
+    "12": {
+      "n": 769,
+      "share_of_1s": 0.53446,
+      "mean_predicted": 0.546585,
+      "roc_auc": 0.737131,
+      "brier": 0.206208,
+      "accuracy_at_threshold": 0.6671,
+      "precision_at_threshold": 0.657201,
+      "recall_at_threshold": 0.788321
+    }
+  },
+  "cv_reference": {
+    "roc_auc_mean": 0.710269,
+    "brier_mean": 0.215088
+  }
+}

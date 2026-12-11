@@ -1,0 +1,11 @@
+name: c5_rf_balanced
+description: C2 with balanced class weights.
+changes_from: c2_rf
+one_change: class weights -> balanced
+expected: >-
+  No gain; the classes are already about 54/46.
+model: {type: random_forest, class_weight: balanced}
+features: [age_at_sale, sale_month, log_lotarea, assess_per_sqft, latitude, longitude]
+preprocessing: {impute: median, missing_flags: true}
+tuning: {method: optuna, sampler: tpe, n_trials: 50, seed: 42, metric: roc_auc}
+cv: {scheme: expanding_monthly, train_months: Jan-Jun 2025, val_months: [2, 3, 4, 5, 6]}

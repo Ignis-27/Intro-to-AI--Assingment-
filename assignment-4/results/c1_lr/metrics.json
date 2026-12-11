@@ -1,0 +1,74 @@
+{
+  "name": "c1_lr",
+  "model": "logistic_regression",
+  "one_change": "model family -> logistic regression",
+  "changes_from": "b0_baseline_zip",
+  "features": [
+    "age_at_sale",
+    "sale_month",
+    "log_lotarea",
+    "assess_per_sqft",
+    "latitude",
+    "longitude"
+  ],
+  "n_dev_rows": 3750,
+  "dev_date_range": [
+    "2025-01-02",
+    "2025-06-30"
+  ],
+  "cv": {
+    "roc_auc_mean": 0.706027,
+    "roc_auc_std": 0.006049,
+    "brier_mean": 0.217397,
+    "oof_roc_auc": 0.705964,
+    "per_fold": [
+      {
+        "val_month": 2,
+        "n_train": 641,
+        "n_val": 592,
+        "roc_auc": 0.703974,
+        "brier": 0.218906
+      },
+      {
+        "val_month": 3,
+        "n_train": 1233,
+        "n_val": 587,
+        "roc_auc": 0.702025,
+        "brier": 0.217268
+      },
+      {
+        "val_month": 4,
+        "n_train": 1820,
+        "n_val": 629,
+        "roc_auc": 0.715249,
+        "brier": 0.213573
+      },
+      {
+        "val_month": 5,
+        "n_train": 2449,
+        "n_val": 662,
+        "roc_auc": 0.710469,
+        "brier": 0.215015
+      },
+      {
+        "val_month": 6,
+        "n_train": 3111,
+        "n_val": 639,
+        "roc_auc": 0.698416,
+        "brier": 0.222223
+      }
+    ]
+  },
+  "threshold_youden": 0.480996,
+  "oof_accuracy_at_threshold": 0.667096,
+  "best_params": {
+    "C": 5.244877819805183,
+    "l1_ratio": 1.0
+  },
+  "n_trials": 50,
+  "versions": {
+    "sklearn": "1.9.1",
+    "optuna": "5.1.0"
+  },
+  "run_utc": "2026-12-11 00:07:30"
+}

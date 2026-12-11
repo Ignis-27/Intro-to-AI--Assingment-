@@ -32,8 +32,8 @@ python -m checks.feature_checks                  # writes evidence/feature_check
 ---
 
 ## 1. Deliverables
-- [ ] **Public GitHub repo link** containing the harness (Part 1) and `A3.md` (or a PDF) with Parts 1–4.
-- [ ] **Recording** of at most 10 minutes, showing screen, voice, and face. Show the harness and the walk test first, then walk through the decisions and features. Don't read from a script.
+- [x] **Public GitHub repo link** containing the harness (Part 1) and `A3.md` (or a PDF) with Parts 1–4.
+- [x] **Recording** of at most 10 minutes, showing screen, voice, and face. Show the harness and the walk test first, then walk through the decisions and features. Don't read from a script.
 - [ ] Be ready for an in-person follow-up. Marks can change after it.
 
 ## 2. Required content

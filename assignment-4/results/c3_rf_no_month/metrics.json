@@ -1,0 +1,75 @@
+{
+  "name": "c3_rf_no_month",
+  "model": "random_forest",
+  "one_change": "feature set -> drop sale_month",
+  "changes_from": "c2_rf",
+  "features": [
+    "age_at_sale",
+    "log_lotarea",
+    "assess_per_sqft",
+    "latitude",
+    "longitude"
+  ],
+  "n_dev_rows": 3750,
+  "dev_date_range": [
+    "2025-01-02",
+    "2025-06-30"
+  ],
+  "cv": {
+    "roc_auc_mean": 0.710269,
+    "roc_auc_std": 0.012683,
+    "brier_mean": 0.215088,
+    "oof_roc_auc": 0.710552,
+    "per_fold": [
+      {
+        "val_month": 2,
+        "n_train": 641,
+        "n_val": 592,
+        "roc_auc": 0.693092,
+        "brier": 0.22251
+      },
+      {
+        "val_month": 3,
+        "n_train": 1233,
+        "n_val": 587,
+        "roc_auc": 0.701026,
+        "brier": 0.218082
+      },
+      {
+        "val_month": 4,
+        "n_train": 1820,
+        "n_val": 629,
+        "roc_auc": 0.709557,
+        "brier": 0.213922
+      },
+      {
+        "val_month": 5,
+        "n_train": 2449,
+        "n_val": 662,
+        "roc_auc": 0.729091,
+        "brier": 0.209047
+      },
+      {
+        "val_month": 6,
+        "n_train": 3111,
+        "n_val": 639,
+        "roc_auc": 0.718577,
+        "brier": 0.211879
+      }
+    ]
+  },
+  "threshold_youden": 0.485019,
+  "oof_accuracy_at_threshold": 0.662271,
+  "best_params": {
+    "max_features": "sqrt",
+    "n_estimators": 350,
+    "max_depth": 13,
+    "min_samples_leaf": 6
+  },
+  "n_trials": 50,
+  "versions": {
+    "sklearn": "1.9.1",
+    "optuna": "5.1.0"
+  },
+  "run_utc": "2026-12-08 23:17:48"
+}

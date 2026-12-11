@@ -1,0 +1,71 @@
+{
+  "name": "b0_baseline_zip",
+  "model": "zip_baseline",
+  "one_change": null,
+  "changes_from": null,
+  "features": [
+    "age_at_sale",
+    "sale_month",
+    "log_lotarea",
+    "assess_per_sqft",
+    "latitude",
+    "longitude"
+  ],
+  "n_dev_rows": 3750,
+  "dev_date_range": [
+    "2025-01-02",
+    "2025-06-30"
+  ],
+  "cv": {
+    "roc_auc_mean": 0.484832,
+    "roc_auc_std": 0.023301,
+    "brier_mean": 0.259825,
+    "oof_roc_auc": 0.484626,
+    "per_fold": [
+      {
+        "val_month": 2,
+        "n_train": 641,
+        "n_val": 592,
+        "roc_auc": 0.493395,
+        "brier": 0.270289
+      },
+      {
+        "val_month": 3,
+        "n_train": 1233,
+        "n_val": 587,
+        "roc_auc": 0.49403,
+        "brier": 0.257276
+      },
+      {
+        "val_month": 4,
+        "n_train": 1820,
+        "n_val": 629,
+        "roc_auc": 0.519008,
+        "brier": 0.253405
+      },
+      {
+        "val_month": 5,
+        "n_train": 2449,
+        "n_val": 662,
+        "roc_auc": 0.463336,
+        "brier": 0.260357
+      },
+      {
+        "val_month": 6,
+        "n_train": 3111,
+        "n_val": 639,
+        "roc_auc": 0.454391,
+        "brier": 0.257799
+      }
+    ]
+  },
+  "threshold_youden": 0.314286,
+  "oof_accuracy_at_threshold": 0.54487,
+  "best_params": {},
+  "n_trials": 0,
+  "versions": {
+    "sklearn": "1.9.1",
+    "optuna": "5.1.0"
+  },
+  "run_utc": "2026-12-08 22:54:42"
+}

@@ -1,0 +1,32 @@
+{
+  "note": "A5 must rebuild these features and this probability exactly from raw_inputs.",
+  "raw_inputs": {
+    "bbl": 4031130053,
+    "zipcode": 11374,
+    "sale_date": "2025-12-08",
+    "pluto_record": {
+      "yearbuilt": 1936.0,
+      "lotarea": 4000.0,
+      "assesstot": 77280.0,
+      "bldgarea": 2187.0,
+      "latitude": 40.72344,
+      "longitude": -73.8675714
+    }
+  },
+  "features": {
+    "age_at_sale": 89.0,
+    "log_lotarea": 8.294299608857235,
+    "assess_per_sqft": 35.3360768175583,
+    "latitude": 40.72344,
+    "longitude": -73.8675714
+  },
+  "prob_above_median": 0.6695487884453589,
+  "above_median": true,
+  "threshold": 0.485019,
+  "actual": {
+    "sale_price": 1300000.0,
+    "comp_median": 985000.0,
+    "comp_count": 77,
+    "label": 1
+  }
+}

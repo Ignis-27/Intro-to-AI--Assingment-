@@ -1,0 +1,34 @@
+name: c2_rf
+description: Tuned random forest on raw numbers (median impute + missing flags; no
+  log/clip/scale needed).
+changes_from: c1_lr
+one_change: model family -> random forest
+expected: Beats C1; latitude/longitude only help non-linearly.
+model:
+  type: random_forest
+  class_weight: null
+features:
+- age_at_sale
+- sale_month
+- log_lotarea
+- assess_per_sqft
+- latitude
+- longitude
+preprocessing:
+  impute: median
+  missing_flags: true
+tuning:
+  method: optuna
+  sampler: tpe
+  n_trials: 50
+  seed: 42
+  metric: roc_auc
+cv:
+  scheme: expanding_monthly
+  train_months: Jan-Jun 2025
+  val_months:
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6

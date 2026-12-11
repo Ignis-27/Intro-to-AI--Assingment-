@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "eligible_2025": 7908,
+    "labelled": 7894,
+    "dev_rows": 3750,
+    "dev_share": 0.541,
+    "holdout_rows": 4144,
+    "holdout_share": 0.531,
+    "repeat_lots_across_halves": 159
+  },
+  "reference": {
+    "eligible_2025": 7908,
+    "labelled": 7894,
+    "dev_rows": 3750,
+    "dev_share": 0.541,
+    "holdout_rows": 4144,
+    "holdout_share": 0.531
+  },
+  "match": true
+}

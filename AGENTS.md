@@ -8,9 +8,9 @@ Generated from `~/.agents/agent-bridges/AGENTS.md.template` on 2026-12-04. Edit 
 - **Stack:** Python 3.13. A3 is write-up only (no model code). A4 adds the training pipeline (scikit-learn family, pytest). A5 adds FastAPI serving.
 - **Run / Test / Lint:** defined per assignment in that folder's `README.md`. Run commands from inside the assignment folder (e.g. `cd assignment-4; python -m pytest`).
 - **Layout:**
-  - `assignment-3/` — **active.** Harness, research decisions, features (`A3.md`). Brief: https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment3.md
-  - `assignment-4/` — not started. Training pipeline and model comparison.
-  - `assignment-5/` — not started. FastAPI model serving.
+  - `assignment-3/` — **done** (submitted). Harness, research decisions, features (`A3.md`). Brief: https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment3.md
+  - `assignment-4/` — **done.** Training pipeline, config-driven experiments, A5 hand-off (`A4.md`). Brief: https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment4.md
+  - `assignment-5/` — **next.** FastAPI model serving. Start from `docs/handoff/2026-12-10-a4-wrapup-a5-start.md`.
   - `docs/adr/`, `docs/handoff/` — shared decision records and session handoffs.
 
 ### Per-assignment isolation
@@ -23,11 +23,11 @@ Find the assignment the user is asking about, then open its stage file before do
 
 | Stage | Status | Go to | Output |
 |---|---|---|---|
-| **A3**: harness, research decisions, features | **Active** | [`assignment-3/STAGE.md`](assignment-3/STAGE.md) | `assignment-3/A3.md`, data-check evidence, walk test |
-| **A4**: training pipeline and model comparison | Not started | `assignment-4/` (stage file to be written when A4 starts) | Pipeline that implements A3's decisions, model comparison, tuning |
+| **A3**: harness, research decisions, features | **Done** (submitted) | [`assignment-3/STAGE.md`](assignment-3/STAGE.md) | `assignment-3/A3.md`, data-check evidence, walk test |
+| **A4**: training pipeline and experiments | **Done** | [`assignment-4/STAGE.md`](assignment-4/STAGE.md) | `assignment-4/A4.md`, rerunnable pipeline, configs + results, A5 hand-off artifacts |
 | **A5**: FastAPI serving | Not started | `assignment-5/` (stage file to be written when A5 starts) | API that takes an address and a sale date and returns a class and/or probability |
 
-If no assignment is named, the active stage is **A3**.
+If no assignment is named, the next stage is **A5** (not started; read the latest `docs/handoff/` note first).
 
 ## Skills
 Skills committed in this repo live in [`.agents/skills/`](.agents/skills/). They are copies of the global harness skills, and these four are used in this project:

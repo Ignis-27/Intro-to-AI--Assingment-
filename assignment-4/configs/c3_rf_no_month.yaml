@@ -1,0 +1,12 @@
+name: c3_rf_no_month
+description: C2 without sale_month.
+changes_from: c2_rf
+one_change: feature set -> drop sale_month
+expected: >-
+  About the same as C2 (link to the answer was -0.01), so drop it.
+model: {type: random_forest, class_weight: null}
+features: [age_at_sale, log_lotarea, assess_per_sqft, latitude, longitude]
+preprocessing: {impute: median, missing_flags: true}
+tuning: {method: optuna, sampler: tpe, n_trials: 50, seed: 42, metric: roc_auc}
+cv: {scheme: expanding_monthly, train_months: Jan-Jun 2025, val_months: [2, 3, 4, 5, 6]}
+
