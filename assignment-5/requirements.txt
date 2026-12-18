@@ -1,0 +1,11 @@
+﻿# Serving dependencies (also installed in the Docker image). Pinned to the versions the model was trained with
+# in ../assignment-4/.venv, so model.joblib unpickles cleanly.
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.7
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+pyarrow>=17

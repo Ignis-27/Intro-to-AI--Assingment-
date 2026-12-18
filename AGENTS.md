@@ -10,7 +10,7 @@ Generated from `~/.agents/agent-bridges/AGENTS.md.template` on 2026-12-04. Edit 
 - **Layout:**
   - `assignment-3/` — **done** (submitted). Harness, research decisions, features (`A3.md`). Brief: https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment3.md
   - `assignment-4/` — **done.** Training pipeline, config-driven experiments, A5 hand-off (`A4.md`). Brief: https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment4.md
-  - `assignment-5/` — **next.** FastAPI model serving. Start from `docs/handoff/2026-12-10-a4-wrapup-a5-start.md`.
+  - `assignment-5/` — **in progress.** FastAPI serving + PLUTO ETL (`A5.md`). Brief: https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment5.md
   - `docs/adr/`, `docs/handoff/` — shared decision records and session handoffs.
 
 ### Per-assignment isolation
@@ -25,9 +25,9 @@ Find the assignment the user is asking about, then open its stage file before do
 |---|---|---|---|
 | **A3**: harness, research decisions, features | **Done** (submitted) | [`assignment-3/STAGE.md`](assignment-3/STAGE.md) | `assignment-3/A3.md`, data-check evidence, walk test |
 | **A4**: training pipeline and experiments | **Done** | [`assignment-4/STAGE.md`](assignment-4/STAGE.md) | `assignment-4/A4.md`, rerunnable pipeline, configs + results, A5 hand-off artifacts |
-| **A5**: FastAPI serving | Not started | `assignment-5/` (stage file to be written when A5 starts) | API that takes an address and a sale date and returns a class and/or probability |
+| **A5**: FastAPI serving | **In progress** (code, tests, Docker done; recording left) | [`assignment-5/STAGE.md`](assignment-5/STAGE.md) | `assignment-5/A5.md`, ETL with data contract, `/predict` API, Dockerfile, tests |
 
-If no assignment is named, the next stage is **A5** (not started; read the latest `docs/handoff/` note first).
+If no assignment is named, the current stage is **A5** (in progress; see `assignment-5/STAGE.md`).
 
 ## Skills
 Skills committed in this repo live in [`.agents/skills/`](.agents/skills/). They are copies of the global harness skills, and these four are used in this project:

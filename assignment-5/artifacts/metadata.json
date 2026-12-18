@@ -1,0 +1,32 @@
+{
+  "model_version": "c3_rf_no_month@2026-12-08",
+  "config": "configs/c3_rf_no_month.yaml",
+  "model_file": "artifacts/model.joblib",
+  "model_sha256": "b46c17d0f0463f0d94c1d43fc2e351ffc38c4249de864711d45265b1e203eaa4",
+  "model_type": "random_forest",
+  "params": {
+    "max_features": "sqrt",
+    "n_estimators": 350,
+    "max_depth": 13,
+    "min_samples_leaf": 6
+  },
+  "training_date_range": [
+    "2025-01-02",
+    "2025-06-30"
+  ],
+  "n_train_rows": 3750,
+  "pluto_version": "24v2",
+  "features": [
+    "age_at_sale",
+    "log_lotarea",
+    "assess_per_sqft",
+    "latitude",
+    "longitude"
+  ],
+  "model_input": "pandas DataFrame with every column in src/features.py FEATURES; missing values as NaN",
+  "threshold": 0.485019,
+  "threshold_rule": "Youden's J on Jan\u2013Jun out-of-fold predictions",
+  "cv_roc_auc": 0.710269,
+  "holdout_roc_auc": 0.740864,
+  "sklearn_version": "1.9.1"
+}
